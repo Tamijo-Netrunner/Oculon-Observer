@@ -1,0 +1,45 @@
+{
+  "name": "oculon-observer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Find Hubworld: Aidalon cards.",
+  "main": "app.js",
+  "type": "module",
+  "engines": {
+    "node": ">=18.x"
+  },
+  "scripts": {
+    "start": "node app.js",
+    "register": "node commands.js",
+    "dev": "nodemon app.js",
+    "dbtest": "node playing/sql3-test.js"
+  },
+  "author": "Fi Fox",
+  "license": "MIT",
+  "dependencies": {
+    "discord-interactions": "^4.0.0",
+    "dotenv": "^16.0.3",
+    "express": "^4.22.3",
+    "sqlite3": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "nodemon": "^3.0.0"
+  },
+  "allowScripts": {
+    "node-gyp@12.4.0": true,
+    "sqlite3@6.0.1": true
+  },
+  "directories": {
+    "example": "examples"
+  },
+  "repository": {
+    "type": "",
+    "url": ""
+  },
+  "keywords": [],
+  "bugs": {
+    "url": ""
+  },
+  "homepage": ""
+}
