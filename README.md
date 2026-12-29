@@ -1,5 +1,11 @@
 ## To deploy
-npx bot-hosting deploy
+
+```sh
+# ensure DISCORD_TOKEN, PUBLIC_KEY, and APP_ID are set in .env
+docker compose up -d --build
+# register slash commands once container is built
+docker run oculon-observer register
+```
 
 ## Project structure
 Below is a basic overview of the project structure:
