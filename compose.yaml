@@ -1,0 +1,7 @@
+services:
+  bot:
+    image: oculon-observer
+    build: .
+    ports:
+      - "25776:25776"
+    env_file: ".env"
